@@ -149,6 +149,14 @@ const modules = [
                 {
                     name: "STANDARD OMG FINAL",
                     file: "Master 2/Ingénierie dirigée par les modèles/Cours/STANDARD OMG FINAL.pdf"
+                },
+                {
+                    name: "Cours 5",
+                    file: "Master 2/Ingénierie dirigée par les modèles/Cours/Cours 5.pdf"
+                },
+                {
+                    name: "Cours 6",
+                    file: "Master 2/Ingénierie dirigée par les modèles/Cours/Cours 6.pdf"
                 }
             ],
             TD: [
