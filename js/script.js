@@ -118,6 +118,10 @@ const modules = [
                 {
                     name: "Liste_Exposé",
                     file: "Master 2/DevOps et maintenance des logiciels/TP/Liste_Exposé.pdf"
+                },
+                {
+                    name: "TP 6",
+                    file: "Master 2/DevOps et maintenance des logiciels/TP/TP6.pdf"
                 }
             ]
         }
