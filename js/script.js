@@ -226,9 +226,17 @@ const modules = [
                 {
                     name: "Solution_Exo5_TD2",
                     file: "Master 2/Spécification et vérification formelle/TD/Solution_Exo5_TD2.pdf"
+                },
+                {
+                    name: "TD 3",
+                    file: "Master 2/Spécification et vérification formelle/TD/TD 3 +TP.pdf"
                 }
             ],
             TP: [
+                {
+                    name: "TP",
+                    file: "Master 2/Spécification et vérification formelle/TP/TD 3 +TP.pdf"
+                },
                 {
                     name: "uppaal64-4.1.26.zip (Windows)",
                     file: "Master 2/Spécification et vérification formelle/uppaal64-4.1.26-1.zip"
