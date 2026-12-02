@@ -317,8 +317,8 @@ const modules = [
             ],
             TP: [
                 {
-                    name: "Travaux_Pratiques",
-                    file: "Master 2/Analyse des données massives/TP/Travaux_Pratiques.pdf"
+                    name: "TP 1",
+                    file: "Master 2/Analyse des données massives/TP/TP1.pdf"
                 }
             ]
         }
