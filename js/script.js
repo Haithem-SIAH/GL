@@ -26,7 +26,12 @@ const modules = [
                     file: "Master 2/Assurance qualité et tests de logiciels/Cours/Cours 2.pdf"
                 }
             ],
-            TD: [],
+            TD: [
+                {
+                    name: "TD",
+                    file: "Master 2/Assurance qualité et tests de logiciels/TD/TD.pdf"
+                }
+            ],
             TP: [
                 {
                     name: "TP 1",
