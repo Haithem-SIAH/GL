@@ -300,10 +300,7 @@ const modules = [
                 }
             ],
             TP: [
-                {
-                    name: "Basic Tutorial_Simpy",
-                    file: ""
-                }
+            
             ]
         }
     },
