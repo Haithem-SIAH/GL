@@ -299,7 +299,12 @@ const modules = [
                     file: "Master 2/Modélisation et évaluation des performances des systèmes/TD/TD 4.pdf"
                 }
             ],
-            TP: []
+            TP: [
+                {
+                    name: "Basic Tutorial_Simpy",
+                    file: "Master 2/Modélisation et évaluation des performances des systèmes/TP/Basic Tutorial_Simpy.pdf"
+                }
+            ]
         }
     },
 
