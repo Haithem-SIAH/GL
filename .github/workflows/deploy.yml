@@ -1,0 +1,68 @@
+name: CI-CD - ESPACE Genie Logiciel
+
+# Déclencher le workflow après chaque push sur main
+on:
+  push:
+    branches:
+      - main
+
+  # Permet aussi de lancer le workflow manuellement
+  workflow_dispatch:
+
+# Autorisations nécessaires pour GitHub Pages
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Eviter plusieurs déploiements simultanés
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+
+  # ETAPE 1 : Vérification et préparation
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Recuperer le code source
+        uses: actions/checkout@v4
+
+      - name: Verifier le fichier principal
+        run: |
+          if [ -f index.html ]; then
+            echo "Le fichier index.html existe."
+          else
+            echo "ERREUR : index.html introuvable !"
+            exit 1
+          fi
+
+      - name: Afficher les fichiers du projet
+        run: ls -la
+
+      - name: Configurer GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Preparer les fichiers du site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+          exclude: |
+            .git/**
+            .github/**
+
+  # ETAPE 2 : Déploiement
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Publier le site sur GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
