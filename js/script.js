@@ -279,9 +279,26 @@ const modules = [
                 {
                     name: "Cours 3",
                     file: "Master 2/Modélisation et évaluation des performances des systèmes/Cours/Cours 3.pdf"
+                },
+                {
+                    name: "Cours 4",
+                    file: "Master 2/Modélisation et évaluation des performances des systèmes/Cours/Cours 4.pdf"
                 }
             ],
-            TD: [],
+            TD: [
+                {
+                    name: "TD 2",
+                    file: "Master 2/Modélisation et évaluation des performances des systèmes/TD/TD 2.pdf"
+                },
+                {
+                    name: "TD 3",
+                    file: "Master 2/Modélisation et évaluation des performances des systèmes/TD/TD 3.pdf"
+                },
+                {
+                    name: "TD 4",
+                    file: "Master 2/Modélisation et évaluation des performances des systèmes/TD/TD 4.pdf"
+                }
+            ],
             TP: []
         }
     },
