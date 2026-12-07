@@ -79,10 +79,6 @@ const modules = [
                 {
                     name: "Cours 4",
                     file: "Master 2/DevOps et maintenance des logiciels/Cours/Cours 4.pdf"
-                },
-                {
-                    name: "Cours 5",
-                    file: "Master 2/DevOps et maintenance des logiciels/Cours/Cours 5.pdf"
                 }
                 
             ],
