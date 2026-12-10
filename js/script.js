@@ -177,7 +177,12 @@ const modules = [
                 {
                     name: "TD'",
                     file: "Master 2/Ingénierie dirigée par les modèles/TD/TD'.pdf"
+                },
+                {
+                    name: "TD raffinement",
+                    file: "Master 2/Ingénierie dirigée par les modèles/TD/TD raffinement.pdf"
                 }
+
             ],
             TP: [
                 {
