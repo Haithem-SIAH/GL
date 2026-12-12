@@ -241,6 +241,10 @@ const modules = [
                 {
                     name: "TD 3",
                     file: "Master 2/Spécification et vérification formelle/TD/TD 3 +TP.pdf"
+                },
+                {
+                    name: "Solution_Exo1_TD3",
+                    file: "Master 2/Spécification et vérification formelle/TD/Solution_Exo1_TD3.pdf"
                 }
             ],
             TP: [
