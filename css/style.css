@@ -248,196 +248,26 @@ button {
 }
 
 
-
-/* =========================================
-   BACK BUTTON — MAGIC MOTION LUXURY
-========================================= */
+/* ==============================
+   BACK BUTTON
+============================== */
 
 .back-button {
-    position: relative;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-
-    padding: 13px 28px;
-    min-height: 46px;
-
-    color: #fff;
-    font-size: clamp(12px, 1.1vw, 14px);
-    font-weight: 800;
-    letter-spacing: 1.5px;
-    text-transform: uppercase;
-
-    background: linear-gradient(
-        120deg,
-        #172554,
-        #4338ca,
-        #7c3aed,
-        #2563eb
-    );
-    background-size: 300% 300%;
-
-    border: 1px solid rgba(196, 181, 253, 0.8);
-    border-radius: 50px;
-
+    padding: 12px 20px;
+    color: #ffffff;
+    background: #263653;
+    border: 1px solid #647da5;
+    border-radius: 12px;
     cursor: pointer;
-    isolation: isolate;
-    overflow: hidden;
-
-    box-shadow:
-        0 7px 22px rgba(79, 70, 229, 0.35),
-        0 0 15px rgba(139, 92, 246, 0.2),
-        inset 0 1px 2px rgba(255,255,255,0.25);
-
-    animation:
-        backFloat 2.4s ease-in-out infinite,
-        backGradient 7s ease infinite;
-
-    transition:
-        transform 0.35s ease,
-        box-shadow 0.35s ease;
+    font-weight: 700;
+    transition: 0.3s;
 }
 
-/* Reflet lumineux animé */
-.back-button::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: -120%;
-    width: 65%;
-    height: 100%;
-
-    background: linear-gradient(
-        110deg,
-        transparent,
-        rgba(255,255,255,0.45),
-        transparent
-    );
-
-    transform: skewX(-25deg);
-    animation: backShine 3.5s ease-in-out infinite;
-    pointer-events: none;
-}
-
-/* Halo pulsant */
-.back-button::after {
-    content: "";
-    position: absolute;
-    inset: -5px;
-    z-index: -1;
-
-    border-radius: inherit;
-    background: linear-gradient(
-        120deg,
-        #818cf8,
-        #c084fc,
-        #38bdf8
-    );
-
-    filter: blur(15px);
-    opacity: 0.35;
-
-    animation: backGlow 2s ease-in-out infinite alternate;
-}
-
-/* Survol */
 .back-button:hover {
-    animation-play-state: paused;
-    transform: translateY(-5px) scale(1.07) rotate(-1deg);
-
-    box-shadow:
-        0 14px 35px rgba(79, 70, 229, 0.55),
-        0 0 30px rgba(168, 85, 247, 0.4);
+    background: #3b4e70;
+    transform: translateX(-4px);
 }
 
-.back-button:hover::before {
-    animation-duration: 1s;
-}
-
-/* Clic */
-.back-button:active {
-    transform: scale(0.94);
-}
-
-/* Mouvement vertical permanent */
-@keyframes backFloat {
-    0%, 100% {
-        translate: 0 0;
-    }
-    50% {
-        translate: 0 -6px;
-    }
-}
-
-/* Dégradé animé */
-@keyframes backGradient {
-    0%, 100% {
-        background-position: 0% 50%;
-    }
-    50% {
-        background-position: 100% 50%;
-    }
-}
-
-/* Reflet */
-@keyframes backShine {
-    0%, 55% {
-        left: -120%;
-    }
-    85%, 100% {
-        left: 150%;
-    }
-}
-
-/* Halo respirant */
-@keyframes backGlow {
-    from {
-        opacity: 0.2;
-        transform: scale(0.96);
-    }
-    to {
-        opacity: 0.65;
-        transform: scale(1.04);
-    }
-}
-
-/* Tablettes */
-@media (max-width: 768px) {
-    .back-button {
-        padding: 12px 23px;
-        min-height: 44px;
-    }
-}
-
-/* Téléphones */
-@media (max-width: 480px) {
-    .back-button {
-        padding: 11px 20px;
-        min-height: 42px;
-        font-size: 12px;
-        letter-spacing: 1.2px;
-    }
-}
-
-/* Petits téléphones */
-@media (max-width: 360px) {
-    .back-button {
-        padding: 10px 16px;
-        font-size: 11px;
-    }
-}
-
-/* Accessibilité */
-@media (prefers-reduced-motion: reduce) {
-    .back-button,
-    .back-button::before,
-    .back-button::after {
-        animation: none;
-    }
-}
-
-/* Caché */
 .back-button[hidden] {
     display: none;
 }
