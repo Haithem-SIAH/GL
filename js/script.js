@@ -385,7 +385,12 @@ const modules = [
         email: "nacira.ghoualmi@univ-annaba.dz",
         coefficient: 1,
         categories: {
-            Cours: [],
+            Cours: [
+                {
+                    name: "Quantum-Computing-Cours-2026",
+                    file: "Master 2/Informatique quantique/Quantum-Computing-Cours-2026.pdf"
+                }
+            ],
         }
     }
 
