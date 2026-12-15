@@ -1,4 +1,3 @@
-
 /* ==============================
    GLOBAL
 ============================== */
@@ -34,7 +33,7 @@ button {
     justify-content: space-between;
     gap: 25px;
     background: #0d1427;
-    border-bottom: 1px solid #ffffff18;
+    border-bottom: 0.3px solid palevioletred;
 }
 
 .profile {
