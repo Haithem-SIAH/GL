@@ -249,7 +249,7 @@ const modules = [
             ],
             TP: [
                 {
-                    name: "TP",
+                    name: "TP_UPPAAL",
                     file: "Master 2/Spécification et vérification formelle/TP/TD 3 +TP.pdf"
                 },
                 {
@@ -259,6 +259,10 @@ const modules = [
                 {
                     name: "uppaal64-4.1.26.zip (Linux)",
                     file: "Master 2/Spécification et vérification formelle/uppaal64-4.1.26-2.zip"
+                },
+                {
+                    name: "prism-4.4-win64-installer.exe (Windows)",
+                    file: "Master 2/Spécification et vérification formelle/prism-4.4-win64-installer.exe"
                 }
             ],
             Micro: [

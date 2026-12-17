@@ -385,7 +385,6 @@ button {
     transform: translate(7px, -50%);
 }
 
-
 /* ==============================
    PDF DOCUMENTS
 ============================== */
@@ -403,9 +402,11 @@ button {
     align-items: center;
     gap: 15px;
     padding: 18px 22px;
+
     background: #17243a;
     border: 1px solid #ffffff18;
     border-radius: 13px;
+
     transition: all 0.3s ease;
     animation: appear 0.4s ease both;
 }
@@ -416,29 +417,68 @@ button {
     box-shadow: 0 8px 25px #21d69b20;
 }
 
+/* Nom du document */
 .pdf-name {
     display: flex;
     align-items: center;
     gap: 15px;
+
     color: #ffffff;
     font-size: 14px;
     font-weight: 600;
+
     min-width: 0;
+    flex: 1;
 }
 
 .pdf-name span:last-child {
     overflow-wrap: anywhere;
 }
 
+
+/* Icône PDF */
 .pdf-symbol {
-    padding: 9px 10px;
-    background: #ff596425;
-    color: #ff7881;
-    border-radius: 8px;
-    font-size: 11px;
-    font-weight: 900;
+    display: inline-block;
+    width: 34px;
+    height: 44px;
     flex-shrink: 0;
+
+    font-size: 0;
+    color: transparent;
+
+    background-image: url("../images/PDF.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    border-radius: 5px;
+    overflow: hidden;
 }
+
+/* Tablettes */
+@media (max-width: 768px) {
+    .pdf-symbol {
+        width: 32px;
+        height: 42px;
+    }
+}
+
+/* Mobiles */
+@media (max-width: 480px) {
+    .pdf-symbol {
+        width: 30px;
+        height: 39px;
+    }
+}
+
+/* Très petits écrans */
+@media (max-width: 360px) {
+    .pdf-symbol {
+        width: 27px;
+        height: 35px;
+    }
+}
+
 
 .download-button {
     display: flex;
@@ -448,7 +488,14 @@ button {
     height: 45px;
     flex-shrink: 0;
     border-radius: 12px;
-    background: linear-gradient(135deg, #16b981, #21d69b);
+    background: linear-gradient(
+        120deg,
+        #00f5d4,
+        #00a8ff,
+        #9b5cff,
+        #ff42b3,
+        #ff9f43
+    );
     box-shadow: 0 5px 18px #21d69b35;
     transition: all 0.3s ease;
 }
