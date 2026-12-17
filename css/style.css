@@ -33,7 +33,7 @@ button {
     justify-content: space-between;
     gap: 25px;
     background: #0d1427;
-    border-bottom: 3px dashed rgb(195, 104, 238);
+    border-bottom: 3px solid rgba(172, 255, 47, 0.658);
 }
 
 .profile {
@@ -180,195 +180,49 @@ button {
 
 
 
-
-
-
-/* ==========================================
-   M2 GL — CINEMATIC 3D LUXURY EXPERIENCE
-========================================== */
+/* =================================
+   MASTER 2 GL — PRESENTATION IMAGE
+================================= */
 
 .m2-presentation {
-    position: relative;
-    isolation: isolate;
-
-    width: min(1100px, 92%);
-    margin: 55px auto;
-
+    width: 88%;
+    margin: 35px auto;
+    padding: 0;
     overflow: hidden;
-    border-radius: 22px;
-
-    border: 1px solid rgba(129, 140, 248, 0.55);
-
-    box-shadow:
-        0 15px 45px rgba(0, 0, 0, 0.4),
-        0 0 25px rgba(99, 102, 241, 0.25),
-        0 0 60px rgba(139, 92, 246, 0.12);
-
-    transform: translateZ(0);
-
-    animation:
-        cinematicFloat 5s ease-in-out infinite,
-        cinematicGlow 4s ease-in-out infinite alternate;
-
-    transition: transform 0.5s ease;
+    border: none;
+    border-radius: 12px;
+    box-shadow: none;
 }
 
-/* Image animée */
 .m2-presentation-image {
     display: block;
     width: 100%;
     height: auto;
     aspect-ratio: 16 / 9;
-
     object-fit: cover;
     object-position: center;
-
-    animation: cinematicZoom 18s ease-in-out infinite alternate;
-
-    transition: filter 0.6s ease;
+    animation: none;
 }
 
-/* Reflet lumineux traversant */
-.m2-presentation::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: 2;
-
-    background: linear-gradient(
-        110deg,
-        transparent 35%,
-        rgba(255, 255, 255, 0.17) 48%,
-        rgba(167, 139, 250, 0.12) 52%,
-        transparent 65%
-    );
-
-    transform: translateX(-120%);
-    animation: cinematicShine 7s ease-in-out infinite;
-
-    pointer-events: none;
-}
-
-/* Bordure lumineuse */
-.m2-presentation::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: 3;
-
-    border: 1px solid rgba(196, 181, 253, 0.45);
-    border-radius: inherit;
-
-    box-shadow:
-        inset 0 0 25px rgba(99, 102, 241, 0.12),
-        inset 0 0 50px rgba(139, 92, 246, 0.08);
-
-    pointer-events: none;
-}
-
-/* Mouvement flottant */
-@keyframes cinematicFloat {
-    0%, 100% {
-        transform: translateY(0) rotateX(0deg);
-    }
-    50% {
-        transform: translateY(-9px) rotateX(1deg);
-    }
-}
-
-/* Halo respirant */
-@keyframes cinematicGlow {
-    from {
-        box-shadow:
-            0 15px 45px rgba(0,0,0,0.4),
-            0 0 20px rgba(99,102,241,0.2);
-    }
-    to {
-        box-shadow:
-            0 20px 55px rgba(0,0,0,0.45),
-            0 0 38px rgba(139,92,246,0.35),
-            0 0 65px rgba(59,130,246,0.15);
-    }
-}
-
-/* Zoom cinématique */
-@keyframes cinematicZoom {
-    from {
-        transform: scale(1);
-    }
-    to {
-        transform: scale(1.055);
-    }
-}
-
-/* Passage du reflet */
-@keyframes cinematicShine {
-    0%, 55% {
-        transform: translateX(-120%);
-    }
-    85%, 100% {
-        transform: translateX(120%);
-    }
-}
-
-/* Interaction souris */
-.m2-presentation:hover {
-    transform: translateY(-8px) scale(1.012);
-}
-
-.m2-presentation:hover .m2-presentation-image {
-    filter: brightness(1.08) saturate(1.12);
-}
-
-/* ==========================
-   TABLETTES
-========================== */
-
+/* Tablette */
 @media (max-width: 768px) {
     .m2-presentation {
-        width: 94%;
-        margin: 35px auto;
-        border-radius: 16px;
-    }
-
-    .m2-presentation:hover {
-        transform: translateY(-4px);
+        width: 92%;
+        margin: 25px auto;
     }
 }
 
-/* ==========================
-   MOBILES
-========================== */
-
+/* Téléphone */
 @media (max-width: 480px) {
     .m2-presentation {
         width: 94%;
-        margin: 25px auto;
-        border-radius: 12px;
+        margin: 20px auto;
     }
 
     .m2-presentation-image {
         aspect-ratio: 4 / 3;
     }
 }
-
-/* ==========================
-   ACCESSIBILITÉ
-========================== */
-
-@media (prefers-reduced-motion: reduce) {
-    .m2-presentation,
-    .m2-presentation-image,
-    .m2-presentation::before {
-        animation: none;
-    }
-
-    .m2-presentation,
-    .m2-presentation-image {
-        transition: none;
-    }
-}
-
 
 /* ==============================
    MAIN CONTAINER
