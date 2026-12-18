@@ -11,7 +11,7 @@
 const modules = [
 
     {
-        name: "Assurance qualité et tests de logiciels",
+        name: "Assurance qualité et tests logiciels",
         enseignant: "Pr.Atil Fadila",
         email: "fadila.atil@univ-annaba.dz",
         coefficient: 3,
@@ -847,7 +847,7 @@ const translations = {
 };
 
 const moduleNamesEN = {
-    "Assurance qualité et tests de logiciels": "Software Quality Assurance and Testing",
+    "Assurance qualité et tests logiciels": "Software Quality Assurance and Testing",
     "DevOps et maintenance des logiciels": "DevOps and Software Maintenance",
     "Ingénierie dirigée par les modèles": "Model-Driven Engineering",
     "Spécification et vérification formelle": "Formal Specification and Verification",
