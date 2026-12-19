@@ -276,7 +276,7 @@ const modules = [
     },
 
     {
-        name: "Modélisation et évaluation des performances des systèmes",
+        name: "Modélisation et simulation des performances des systèmes",
         enseignant: "Pr.Tolba Cherif",
         email: "cherif.tolba@univ-annaba.dz",
         coefficient: 2,
@@ -851,7 +851,7 @@ const moduleNamesEN = {
     "DevOps et maintenance des logiciels": "DevOps and Software Maintenance",
     "Ingénierie dirigée par les modèles": "Model-Driven Engineering",
     "Spécification et vérification formelle": "Formal Specification and Verification",
-    "Modélisation et évaluation des performances des systèmes": "System Performance Modeling and Evaluation",
+    "Modélisation et simulation des performances des systèmes": "System Performance Modeling and Simulation",
     "Analyse des données massives": "Big Data Analytics",
     "Méthodologie de recherche": "Research Methodology",
     "Informatique quantique": "Quantum Computing"

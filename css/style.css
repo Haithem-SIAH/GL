@@ -33,7 +33,6 @@ button {
     justify-content: space-between;
     gap: 25px;
     background: #0d1427;
-    border-bottom: 3px solid rgba(172, 255, 47, 0.658);
 }
 
 .profile {
