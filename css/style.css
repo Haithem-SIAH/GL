@@ -19,26 +19,106 @@ button {
     font-family: inherit;
 }
 
-
-/* ==============================
-   NAVBAR
-============================== */
+/* =================================
+   NAVBAR — CINEMATIC LUXURY
+================================= */
 
 .navbar {
     width: 100%;
     min-height: 110px;
     padding: 18px 6%;
+
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 25px;
-    background: #0d1427;
+
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    background: #080e20;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.35);
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
 }
 
+/* Image animée en arrière-plan */
+.navbar::before {
+    content: "";
+    position: absolute;
+    inset: -8%;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(5, 10, 25, 0.35),
+            rgba(5, 10, 25, 0.10),
+            rgba(5, 10, 25, 0.35)
+        ),
+        url("../images/navbar-luxury.png");
+
+    background-size: cover;
+    background-position: center;
+
+    animation: luxuryMotion 18s ease-in-out infinite alternate;
+
+    z-index: -1;
+}
+
+/* Mouvement lent et élégant */
+@keyframes luxuryMotion {
+    0% {
+        transform: scale(1);
+        background-position: 45% center;
+    }
+
+    100% {
+        transform: scale(1.08);
+        background-position: 55% center;
+    }
+}
+
+/* Profil */
 .profile {
     display: flex;
     align-items: center;
     gap: 22px;
+    position: relative;
+    z-index: 1;
+}
+
+/* Tablette */
+@media (max-width: 768px) {
+    .navbar {
+        min-height: 95px;
+        padding: 16px 4%;
+        gap: 15px;
+    }
+
+    .profile {
+        gap: 15px;
+    }
+}
+
+/* Téléphone */
+@media (max-width: 480px) {
+    .navbar {
+        min-height: 85px;
+        padding: 14px 4%;
+        gap: 10px;
+    }
+
+    .profile {
+        gap: 10px;
+    }
+}
+
+/* Respect des préférences de mouvement */
+@media (prefers-reduced-motion: reduce) {
+    .navbar::before {
+        animation: none;
+    }
 }
 
 
