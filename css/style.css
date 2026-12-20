@@ -1366,3 +1366,14 @@ button {
         z-index: 99999;
     }
 }
+
+/* =================================
+   LANGUAGE BUTTONS — ALWAYS ON TOP
+================================= */
+
+#frBtn,
+#enBtn {
+    position: relative;
+    z-index: 9999;
+    isolation: isolate;
+}
