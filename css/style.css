@@ -584,7 +584,6 @@ button {
     flex-shrink: 0;
     border-radius: 12px;
     background-color: #0d1427;
-    box-shadow: 0 5px 18px #21d69b35;
     transition: all 0.3s ease;
 }
 
@@ -592,7 +591,7 @@ button {
     width: 21px;
     height: 21px;
     fill: none;
-    stroke: white;
+    stroke: #21d69b;
     stroke-width: 2;
     stroke-linecap: round;
     stroke-linejoin: round;
