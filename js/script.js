@@ -310,7 +310,10 @@ const modules = [
                 }
             ],
             TP: [
-            
+                {
+                    name: "Basic Tutorial_Simpy",
+                    file: "Master 2/Modélisation et évaluation des performances des systèmes/TP/Basic Tutorial_Simpy.pdf"
+                }       
             ]
         }
     },
