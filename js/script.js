@@ -336,6 +336,14 @@ const modules = [
                 {
                     name: "Cours 2",
                     file: "Master 2/Analyse des données massives/Cours/Cours 2.pdf"
+                },
+                {
+                    name: "Cours 3",
+                    file: "Master 2/Analyse des données massives/Cours/Cours 3.pdf"
+                },
+                {
+                    name: "Cours 4",
+                    file: "Master 2/Analyse des données massives/Cours/Cours 4.pdf"
                 }
             ],
             TD: [
